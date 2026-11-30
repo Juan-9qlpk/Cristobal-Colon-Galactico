@@ -25,12 +25,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/usuarios/crear/",
+              "raw": "http://192.168.100.8:8117/api/usuarios/crear/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "usuarios",
@@ -56,12 +59,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/usuarios/crear/",
+              "raw": "http://192.168.100.8:8117/api/usuarios/crear/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "usuarios",
@@ -87,12 +93,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/usuarios/crear/",
+              "raw": "http://192.168.100.8:8117/api/usuarios/crear/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "usuarios",
@@ -118,12 +127,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/usuarios/crear/",
+              "raw": "http://192.168.100.8:8117/api/usuarios/crear/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "usuarios",
@@ -149,12 +161,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/usuarios/crear/",
+              "raw": "http://192.168.100.8:8117/api/usuarios/crear/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "usuarios",
@@ -180,12 +195,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/usuarios/",
+              "raw": "http://192.168.100.8:8117/api/usuarios/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "usuarios",
@@ -210,12 +228,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/usuarios/1/",
+              "raw": "http://192.168.100.8:8117/api/usuarios/1/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "usuarios",
@@ -241,12 +262,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/usuarios/1/modificar/",
+              "raw": "http://192.168.100.8:8117/api/usuarios/1/modificar/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "usuarios",
@@ -273,12 +297,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/usuarios/5/eliminar/",
+              "raw": "http://192.168.100.8:8117/api/usuarios/5/eliminar/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "usuarios",
@@ -311,12 +338,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/naves/crear/",
+              "raw": "http://192.168.100.8:8117/api/naves/crear/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "naves",
@@ -342,12 +372,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/misiones/asignar/",
+              "raw": "http://192.168.100.8:8117/api/misiones/asignar/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "misiones",
@@ -373,12 +406,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/misiones/1/tripulacion/",
+              "raw": "http://192.168.100.8:8117/api/misiones/1/tripulacion/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "misiones",
@@ -405,12 +441,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/misiones/1/finalizar/",
+              "raw": "http://192.168.100.8:8117/api/misiones/1/finalizar/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "misiones",
@@ -428,12 +467,15 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "http://localhost:8000/api/capitanes/1/exoplanetas/",
+              "raw": "http://192.168.100.8:8117/api/capitanes/1/exoplanetas/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "capitanes",
@@ -460,12 +502,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/misiones/asignar/",
+              "raw": "http://192.168.100.8:8117/api/misiones/asignar/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "misiones",
@@ -491,12 +536,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/misiones/2/finalizar/",
+              "raw": "http://192.168.100.8:8117/api/misiones/2/finalizar/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "misiones",
@@ -529,12 +577,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/naves/crear/",
+              "raw": "http://192.168.100.8:8117/api/naves/crear/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "naves",
@@ -560,12 +611,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/misiones/3/finalizar/",
+              "raw": "http://192.168.100.8:8117/api/misiones/3/finalizar/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "misiones",
@@ -592,12 +646,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/misiones/3/tripulacion/",
+              "raw": "http://192.168.100.8:8117/api/misiones/3/tripulacion/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "misiones",
@@ -624,12 +681,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/capitanes/2/exoplanetas/",
+              "raw": "http://192.168.100.8:8117/api/capitanes/2/exoplanetas/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "capitanes",
@@ -656,12 +716,15 @@
               }
             },
             "url": {
-              "raw": "http://localhost:8000/api/misiones/asignar/",
+              "raw": "http://192.168.100.8:8117/api/misiones/asignar/",
               "protocol": "http",
               "host": [
-                "localhost"
+                "192",
+                "168",
+                "100",
+                "8"
               ],
-              "port": "8000",
+              "port": "8117",
               "path": [
                 "api",
                 "misiones",
