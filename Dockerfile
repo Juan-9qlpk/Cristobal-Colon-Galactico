@@ -9,10 +9,10 @@ COPY requirements.txt .
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY ejemplo/ .
+COPY ejemplo . .
 
 RUN mkdir -p /data
 
 EXPOSE 8000
 
-CMD ["gunicorn", "ejemplo.wsgi:application", "--bind", "0.0.0.0:8000"]
+CMD ["gunicorn", "cristobal_colon_galactico.wsgi:application", "--bind", "0.0.0.0:8000"]
